@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal | CSE Department</title>
+</head>
+
+<body>
+
+  <a href="#main">Skip to main content</a>
+
+  <header id="top">
+    <h1>Student Portal</h1>
+    <img src="mountain.jpg" alt="Photo of Akashdeeep Singh" width="200">
+    <p>Welcome, Akashdeeep Singh | Roll No: 2610991099</p>
+    <button type="button">Logout</button>
+  </header>
+
+  <nav aria-label="Main menu">
+    <a href="#dashboard" aria-current="page">Dashboard</a> |
+    <a href="#courses">Courses</a> |
+    <a href="#notices">Notices</a> |
+    <a href="#feedback">Feedback</a>
+  </nav>
+
+  <hr>
+
+  <main id="main">
+
+    <section id="dashboard" aria-labelledby="dashboard-title">
+      <h2 id="dashboard-title">Dashboard</h2>
+      <ul>
+        <li>Course: B.Tech CSE</li>
+        <li>Semester: 1</li>
+        <li>Attendance: 90%</li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <section id="courses" aria-labelledby="courses-title">
+      <h2 id="courses-title">My Courses</h2>
+      <table border="1" cellpadding="6">
+        <caption>Courses for Semester 1</caption>
+        <thead>
+          <tr>
+            <th scope="col">Code</th>
+            <th scope="col">Course</th>
+            <th scope="col">Faculty</th>
+            <th scope="col">Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>CSE101</td>
+            <td>Web Technology</td>
+            <td>Mr. Harish Kumar</td>
+            <td><button type="button" aria-label="View Web Technology course">View</button></td>
+          </tr>
+          <tr>
+            <td>CSE102</td>
+            <td>Programming in C</td>
+            <td>Mr Rajesh</td>
+            <td><button type="button" aria-label="View Programming in C course">View</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr>
+
+    <section id="notices" aria-labelledby="notices-title">
+      <h2 id="notices-title">Notices</h2>
+      <p><strong>Info:</strong> Mid-semester exams start on 20 November.</p>
+      <p><strong>Warning:</strong> Last date to submit assignments is 10 November.</p>
+    </section>
+
+    <hr>
+
+    <section id="feedback" aria-labelledby="feedback-title">
+      <h2 id="feedback-title">Send Feedback</h2>
+      <p>Fields marked * are required.</p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Your feedback</legend>   
+
+          <p>
+            <label for="subject">Subject *</label><br>
+            <select id="subject" name="subject" required>
+              <option value="">-- Select --</option>
+              <option>Course</option>
+              <option>Faculty</option>
+              <option>Facilities</option>
+            </select>
+          </p> 
+               
+          <p>
+            <label for="email">Email *</label><br>
+            <input type="email" id="email" name="email" required
+                   autocomplete="email" aria-describedby="email-hint">
+            <br><small id="email-hint">Example: name@example.com</small>
+          </p>
+
+          <p>
+            <label for="message">Message *</label><br>
+            <textarea id="message" name="message" rows="4" cols="30"
+                      required minlength="10" maxlength="300"
+                      aria-describedby="message-hint"></textarea>
+            <br><small id="message-hint">10 to 300 characters</small>
+          </p>
+
+          <p>
+            <button type="submit">Submit</button>
+            <button type="reset">Clear</button>
+          </p>
+        </fieldset>
+      </form>
+    </section> 
+
+  </main>
+
+  <hr>
+
+  <footer>
+    <p><a href="#top">Back to top</a></p>
+    <p>&copy; 2026 Department of Computer Science and Engineering</p>
+  </footer>
+
+</body>
+</html>

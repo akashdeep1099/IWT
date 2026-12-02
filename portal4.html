@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile</title>
+
+  <style>
+    /* ===== INHERITANCE: set once on body, children copy it ===== */
+    body {
+      font-family: Arial, sans-serif;   /* inherited by all text */
+      color: #222;                      /* inherited by all text */
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    /* ===== 1. ELEMENT selector ===== */
+    h1 { color: #1a4d80; }
+    h2 { border-bottom: 2px solid #1a4d80; }   /* border is NOT inherited */
+
+    /* ===== 2. CLASS selector ===== */
+    .label { font-weight: bold; }
+
+    /* ===== 3. ID selector ===== */
+    #name { text-transform: uppercase; }
+
+    /* ===== 4. ATTRIBUTE selector ===== */
+    a[href$=".pdf"]       { color: crimson; }          /* links ending in .pdf */
+    a[target="_blank"]    { font-style: italic; }      /* links that open a new tab */
+
+    /* ===== 5. COMBINED selectors ===== */
+    .skills li { color: green; }              /* descendant: li inside .skills */
+    .skills > li:first-child { font-weight: bold; }   /* child + pseudo-class */
+    h2 + p { background-color: #eef4fb; }     /* adjacent: p right after h2 */
+    h2, h3 { letter-spacing: 1px; }           /* group */
+
+    /* ===== 6. SPECIFICITY: same <p>, three competing rules ===== */
+    p        { color: black; }      /* element: lowest */
+    .bio     { color: blue; }       /* class: wins over element */
+    #about   { color: green; }      /* id: wins over class */
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1 id="name">Akashdeep Singh</h1>
+    <p>B.Tech CSE | Semester 1</p>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Details</h2>
+      <p><span class="label">Roll No:</span> 2610991099</p>
+      <p><span class="label">Course:</span> B.Tech CSE</p>
+      <p><span class="label">Email:</span> akashdeep1099.becse26@chitkara.edu.in</p>
+    </section>
+
+    <section>
+      <h2>About</h2>
+      <p class="bio" id="about">Specificity: this text is green, because the id rule beats the class rule and the element rule.</p>
+      <p class="bio">This text is blue, because the class rule beats the element rule.</p>
+      <p>This text is black, because only the element rule applies.</p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>C Programming</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Links</h2>
+      <p><a href="resume.pdf">Download resume (PDF)</a></p>
+      <p><a href="https://github.com" target="_blank">My GitHub (opens in new tab)</a></p>
+    </section>
+
+  </main>
+
+</body>
+</html>

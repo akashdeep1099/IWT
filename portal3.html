@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 700px; margin: 0 auto; padding: 20px; }
+
+    /* Links: keep this order */
+    a:link    { color: blue; }
+    a:visited { color: purple; }
+    a:hover   { color: green; }
+    a:active  { color: orange; }
+
+    /* Buttons */
+    button:hover  { background-color: #cfe3ff; }
+    button:active { transform: scale(0.95); }
+
+    /* Focus */
+    a:focus, button:focus, input:focus, textarea:focus, select:focus {
+      outline: 3px solid #1976d2;
+    }
+
+    /* Form validation */
+    input:valid, textarea:valid, select:valid { border: 2px solid green; }
+    input:invalid, textarea:invalid, select:invalid { border: 2px solid red; }
+
+    /* Lists and table */
+    #dashboard li:first-child { font-weight: bold; }
+    #dashboard li:last-child  { color: green; }
+    table { border-collapse: collapse; }
+    th, td { border: 1px solid #999; padding: 6px; }
+    tbody tr:nth-child(even) { background-color: #eef4fb; }
+    tbody tr:hover { background-color: #fff3b0; }
+
+    /* Highlight the section you jumped to */
+    section:target { background-color: #fff3b0; }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Student Portal</h1>
+    <p>Welcome, Rahul Sharma | Roll No: 2610990001</p>
+    <button type="button">Logout</button>
+  </header>
+
+  <nav>
+    <a href="#dashboard">Dashboard</a> |
+    <a href="#courses">Courses</a> |
+    <a href="#feedback">Feedback</a>
+  </nav>
+
+  <hr>
+
+  <main>
+
+    <section id="dashboard">
+      <h2>Dashboard</h2>
+      <ul>
+        <li>Course: B.Tech CSE</li>
+        <li>Semester: 1</li>
+        <li>Attendance: 82%</li>
+      </ul>
+    </section>
+
+    <section id="courses">
+      <h2>My Courses</h2>
+      <table>
+        <thead>
+          <tr><th>Code</th><th>Course</th><th>Faculty</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>CSE101</td><td>Web Technology</td><td>Mr. S. Singh</td></tr>
+          <tr><td>CSE102</td><td>Programming in C</td><td>Dr. R. Kaur</td></tr>
+          <tr><td>CSE103</td><td>Mathematics</td><td>Dr. A. Sharma</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="feedback">
+      <h2>Send Feedback</h2>
+      <form action="#" method="post">
+        <p>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" required>
+        </p>
+        <p>
+          <label for="message">Message:</label><br>
+          <textarea id="message" rows="3" cols="30" required minlength="10"></textarea>
+        </p>
+        <button type="submit">Submit</button>
+        <button type="reset">Clear</button>
+      </form>
+    </section>
+
+  </main>
+
+  <hr>
+
+  <footer>
+    <p>&copy; 2026 Department of Computer Science and Engineering</p>
+  </footer>
+
+</body>
+</html>

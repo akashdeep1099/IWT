@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Registration</title>
+</head>
+
+<body>
+
+  <h1>Student Registration</h1>
+
+  <form action="#" method="post">
+
+    <p>
+      Name:<br>
+      <input type="text" name="name" required minlength="3" maxlength="40"
+             pattern="[A-Za-z ]+" title="Letters and spaces only">
+    </p>
+
+    <p>
+      Email:<br>
+      <input type="email" name="email" required>
+    </p>
+
+    <p>
+      Phone:<br>
+      <input type="tel" name="phone" required pattern="[6-9][0-9]{9}"
+             title="10 digits, starting with 6, 7, 8 or 9">
+    </p>
+
+    <p>
+      Password:<br>
+      <input type="password" name="password" required minlength="8" maxlength="20"
+             pattern="(?=.*[0-9])(?=.*[A-Za-z]).*"
+             title="At least one letter and one number">
+    </p>
+
+    <p>
+      Age:<br>
+      <input type="number" name="age" required min="16" max="30">
+    </p>
+
+    <p>
+      Gender:<br>
+      <input type="radio" name="gender" value="male" required> Male
+      <input type="radio" name="gender" value="female"> Female
+    </p>
+
+    <p>
+      Course:<br>
+      <select name="course" required>
+        <option value="">-- Select --</option>
+        <option>B.Tech CSE</option>
+        <option>B.Tech IT</option>
+        <option>BCA</option>
+      </select>
+    </p>
+
+    <p>
+      Interests:<br>
+      <input type="checkbox" name="interest" value="coding"> Coding
+      <input type="checkbox" name="interest" value="music"> Music
+    </p>
+
+    <p>
+      Address:<br>
+      <textarea name="address" rows="3" cols="30" required minlength="10" maxlength="200"></textarea>
+    </p>
+
+    <p>
+      <button type="submit">Register</button>
+      <button type="reset">Clear</button>
+    </p>
+
+  </form>
+
+</body>
+</html>
